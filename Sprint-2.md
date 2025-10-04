@@ -1,4 +1,4 @@
-##timeline
+## timeline
 - sprint start (10/02/2025)
 - sprint finish (10/23/2025)
 - presentation 3 (10/21/2025)
