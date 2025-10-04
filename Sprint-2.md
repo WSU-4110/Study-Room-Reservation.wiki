@@ -1,10 +1,14 @@
-- sprint 2 → what we need to get done
+##timeline
+- sprint start (10/02/2025)
+- sprint finish (10/23/2025)
+- presentation 3 (10/21/2025)
+
+## sprint 2 → what we need to get done
     - complete the front end for the rest of the pages
     - get the front end, back end, and database synced up for the main booking functionality
     - mockup for all the pages completed
-- sprint 3
 
-pages and functionalities to be mocked up and finished
+## pages and functionalities to be mocked up and finished
 
 - [ ]  school page: select school
 - [ ]  login page: re-enter email, re-enter password
