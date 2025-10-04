@@ -1,0 +1,4 @@
+- sprint 1 → what we have done
+    - completed page: school selection, login, booking with min functionality
+    - mockups for the main pages complete
+    - basic parts of databse completed
