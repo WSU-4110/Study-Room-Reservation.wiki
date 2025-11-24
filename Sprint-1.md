@@ -22,13 +22,14 @@
 </ul>
 <h3 data-start="718" data-end="747"><strong data-start="722" data-end="747">Team Responsibilities</strong></h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+
 Member | Responsibilities
 -- | --
-Haniah Ahmed | Email IT and gather coordination details; research scraping data for study rooms and login; finalize project timeline.
-YanYan | Begin developing frontend features, particularly the login page UI.
-Nancy | Create initial UI/UX mockups in Figma for the login and dashboard pages.
-Oliver | Begin setting up the PostgreSQL database.
-Simeon | Work with Oliver on PostgreSQL setup and backend structure.
+<p>* Haniah Ahmed | Email IT and gather coordination details; research scraping data for study rooms and login; finalize project timeline.</p>
+<p>* YanYan | Begin developing frontend features, particularly the login page UI. </p>
+<p>* Nancy | Create initial UI/UX mockups in Figma for the login and dashboard pages. </p>
+<p>* Oliver | Begin setting up the PostgreSQL database.</p>
+<p>* Simeon | Work with Oliver on PostgreSQL setup and backend structure.</p>
 
 </div></div>
 <h3 data-start="1261" data-end="1293"><strong data-start="1265" data-end="1293">Sprint 1 Meeting Summary</strong></h3>
